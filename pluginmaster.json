@@ -40,7 +40,7 @@
     "Author": "Arka",
     "Name": "Appart Lights",
     "InternalName": "AppartLights",
-    "AssemblyVersion": "0.7.0.0",
+    "AssemblyVersion": "0.7.1.0",
     "Punchline": "Allume, eteint et colore les lampes de ton appartement.",
     "Description": "Liste les meubles lumineux d'un interieur de housing et permet d'allumer/eteindre, regler l'intensite et changer la couleur, avec selection groupee. Synchronisation optionnelle avec d'autres joueurs via un serveur relais (les autres joueurs doivent avoir le plugin).",
     "ApplicableVersion": "any",
